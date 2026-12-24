@@ -81,3 +81,24 @@ Something I would still improve: add CSRF tokens to POST forms, require login fo
 - Create and merge the seven task branches as described in the lab.
 - Make at least 15 meaningful commits and push `main`.
 - Capture the five required screenshots after running and testing locally.
+
+## Project Structure
+
+- `includes/` — Shared PHP functions and templates.
+- `css/` — Application styles.
+- `data/` — JSON event storage.
+- `uploads/` — Uploaded event posters.
+- `api/` — JSON API endpoint.
+
+## Main Features
+
+- PHP indexed and associative arrays.
+- Event management using JSON files.
+- Event search and category filters.
+- Add and delete events with validation.
+- CSV export and poster uploads.
+- JavaScript fetch with a PHP JSON API.
+
+## Technologies
+
+PHP, HTML, CSS, JavaScript, JSON, Git and GitHub.
